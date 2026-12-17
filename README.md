@@ -85,7 +85,7 @@ func main() {
 }
 ```
 
-`Init` 会输出包含 `logo.Version` 的 banner，并写入 `latest.log`；在 `stdout: true` 时同时写入真实控制台。
+`Init` 会输出启动 banner 并写入 `latest.log`；在 `stdout: true` 时同时写入真实控制台。可通过 `Config.Banner`（YAML 中的 `banner`）提供自定义文本，留空时使用内置 banner。两种模板中的 `{{VERSION}}` 都会替换为 `logo.Version`。
 
 完整示例见 [`examples/basic`](examples/basic)。
 

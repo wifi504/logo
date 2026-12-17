@@ -3,6 +3,8 @@ package logo
 // Config is the logs configuration section expected by the framework.
 // Callers load YAML (or other sources) into this struct and pass it to Init.
 type Config struct {
+	// Banner 是启动横幅模板，留空时使用内置横幅。
+	Banner string `yaml:"banner"`
 	// Level is the global default threshold: debug | info | warn | error | off.
 	// Meaning: emit Logger lines at this severity and above; off suppresses all.
 	Level string `yaml:"level"`

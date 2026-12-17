@@ -65,7 +65,7 @@ func Init(cfg Config) error {
 
 	go midnightLoop(stopCh)
 
-	banner := renderBanner()
+	banner := renderBanner(cfg.Banner)
 	if !strings.HasSuffix(banner, "\n") {
 		banner += "\n"
 	}

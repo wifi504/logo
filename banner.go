@@ -8,6 +8,9 @@ import (
 //go:embed banner.txt
 var bannerTemplate string
 
-func renderBanner() string {
-	return strings.ReplaceAll(bannerTemplate, "{{VERSION}}", Version)
+func renderBanner(template string) string {
+	if template == "" {
+		template = bannerTemplate
+	}
+	return strings.ReplaceAll(template, "{{VERSION}}", Version)
 }
